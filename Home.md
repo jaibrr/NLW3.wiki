@@ -1,6 +1,9 @@
 Welcome to the NLW3 wiki!
 
 
+![Logomarca Happy](https://github.com/jabrr/NLW3/blob/main/public/images/logo_happy.svg)
+
+
 <h2> 💻 Projeto</h2>
 
 O Happy é um projeto que visa mapear os orfanatos das cidades e incentivar visitas às crianças
